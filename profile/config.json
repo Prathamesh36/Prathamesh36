@@ -1,5 +1,6 @@
 {
   "username": "Prathamesh36",
+  "excludedLanguages": ["Rich Text Format"],
   "name": "PRATHAM",
   "role": "Java Backend Developer who builds cinematic portfolio sites",
   "location": "Pune, India",

@@ -27,6 +27,9 @@ const FONT_700_BUF = readFileSync(FONT_700_PATH);
 const fontCache = new Map();
 
 const config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
+const excludedLanguages = new Set(
+  (config.excludedLanguages ?? []).map((name) => String(name).trim().toLowerCase())
+);
 
 // Standard GitHub language colors for the small project language square indicator.
 const LANGUAGE_COLORS = {
@@ -1098,7 +1101,9 @@ ${delayRules.join("")}
 
 // Allocate top languages (+ Other) to exactly 100 integer squares via largest remainder.
 function allocate100Squares(languages) {
-  const valid = (languages ?? []).filter((l) => l.size > 0);
+  const valid = (languages ?? [])
+    .filter((l) => l.size > 0 && !excludedLanguages.has(String(l.name).trim().toLowerCase()))
+    .sort((a, b) => b.size - a.size);
   const total = valid.reduce((acc, l) => acc + l.size, 0);
   if (!total) return [];
 

@@ -16,6 +16,9 @@ if (!token) {
 
 const config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
 const login = config.username;
+const excludedLanguages = new Set(
+  (config.excludedLanguages ?? []).map((name) => String(name).trim().toLowerCase())
+);
 
 async function graphql(query, variables = {}) {
   const res = await fetch(GRAPHQL_ENDPOINT, {
@@ -225,6 +228,7 @@ async function main() {
     }
     for (const edge of repo.languages?.edges ?? []) {
       const name = edge.node.name;
+      if (excludedLanguages.has(name.toLowerCase())) continue;
       const existing = languageMap.get(name) ?? {
         name,
         color: edge.node.color ?? null,

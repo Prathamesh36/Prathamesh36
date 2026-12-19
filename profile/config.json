@@ -1,0 +1,135 @@
+{
+  "username": "Prathamesh36",
+  "name": "PRATHAM",
+  "role": "Java Backend Developer who builds cinematic portfolio sites",
+  "location": "Pune, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "gridSize": 40,
+    "crop": {
+      "top": 0.08,
+      "left": 0.16,
+      "size": 0.68
+    },
+    "bgThreshold": 40,
+    "contrast": 1.15
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#FBE2DE", "#F7C6BF", "#F08A80", "#E84843", "#E1141A", "#9A0B10", "#4A070A"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#3B090C", "#5A0D12", "#9A1218", "#C81319", "#E1141A", "#FF5A5E", "#FFB8B5"]
+    }
+  },
+  "about": [
+    {
+      "message": "Working on Payment Gateway System",
+      "date": "now"
+    },
+    {
+      "message": "Learning Spring AI and agentic backend development",
+      "date": "active"
+    },
+    {
+      "message": "Shipped an AI-driven code-generation SaaS MVP",
+      "date": "shipped"
+    },
+    {
+      "message": "Started building backend projects / 2024",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Spring AI", "icon": "spring-ai" },
+    { "name": "Spring Security", "icon": "springsecurity" },
+    { "name": "Hibernate", "icon": "hibernate" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "React", "icon": "react" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "name": "Lovable",
+      "url": "https://github.com/Prathamesh36/Lovable",
+      "description": "AI-driven code-generation SaaS platform inspired by Lovable and v0.dev.",
+      "language": "Java",
+      "tags": ["Java", "Spring Boot", "Spring AI", "SaaS"]
+    },
+    {
+      "name": "SkillSync-AI",
+      "url": "https://github.com/Prathamesh36/SkillSync-AI",
+      "description": "AI-powered hiring platform built with Spring Boot and Spring AI.",
+      "language": "JavaScript",
+      "tags": ["JavaScript", "Spring Boot", "Spring AI", "Hiring"]
+    },
+    {
+      "name": "Airbnb-Application",
+      "url": "https://github.com/Prathamesh36/Airbnb-Application",
+      "description": "Backend application exploring an Airbnb-style booking experience.",
+      "language": "Java",
+      "tags": ["Java", "Backend", "Booking"]
+    },
+    {
+      "name": "Chat-Application",
+      "url": "https://github.com/Prathamesh36/Chat-Application",
+      "description": "Real-time chat application using Spring Boot, React, and WebSockets.",
+      "language": "Java",
+      "tags": ["Java", "Spring Boot", "React", "WebSocket"]
+    }
+  ],
+  "links": [
+    {
+      "id": "leetcode",
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/pdpatil1006/",
+      "handle": "pdpatil1006"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Prathamesh36",
+      "handle": "@Prathamesh36"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/prathamesh1006/",
+      "handle": "in/prathamesh1006"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:pdpatil1006@gmail.com",
+      "handle": "pdpatil1006@gmail.com"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  }
+}
